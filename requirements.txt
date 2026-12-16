@@ -1,0 +1,15 @@
+# Versiones usadas en las pruebas locales (Python 3.11). PyTorch se instala aparte según la versión de CUDA.
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.0.6
+pyarrow==24.0.0
+trimesh==5.1.0
+open3d==0.20.0
+scikit-image==0.26.0
+matplotlib==3.11.1
+statsmodels==0.14.6
+huggingface_hub==1.20.1
+modal==1.6.2
+# Solo para regenerar los documentos de codigo/documentos
+python-docx==1.2.0
+reportlab==5.0.1

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datos pesados y mallas (no se redistribuyen; ver DATASHEET.md)
+datos/glbs/
+datos/artista_quad/
+datos/entrada_s2/
+datos/objaverse_meta/
+datos/modal_registros/
+datos/lineabase/*/
+datos/candidatos.parquet
+datos/object-paths.json.gz
+*.glb
+*.obj
+*.npz
+
+# Pesos y checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Secretos y configuración local
+.env
+.modal.toml
+
+# Sistema y Office
+.DS_Store
+Thumbs.db
+~$*

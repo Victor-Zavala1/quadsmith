@@ -1,0 +1,1883 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/aOi4pLP0FKM6Wl6sjKNVoZpI5fY</id>
+  <title>arXiv Query: search_query=&amp;id_list=2509.21420,2610.19777,2412.09548,2411.07025,2503.15265,2503.11629,2508.19188,2505.16761,2509.12501,2507.02477,2501.14317,2504.19545,2605.16813,2506.07020,2405.13745,2512.14692,2502.06608,2501.12202,2506.15442,2505.07747,2412.01506,2406.10163,2408.02555,2311.15475,2002.10880,2601.21314,2603.01515,2606.04621,2606.30673,2403.02151,2404.07191,2408.00653,2311.04400,2212.08051,2307.05663,2406.13897,2509.19995&amp;start=0&amp;max_results=50</title>
+  <updated>2026-11-01T18:14:11Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=50&amp;id_list=2509.21420,2610.19777,2412.09548,2411.07025,2503.15265,2503.11629,2508.19188,2505.16761,2509.12501,2507.02477,2501.14317,2504.19545,2605.16813,2506.07020,2405.13745,2512.14692,2502.06608,2501.12202,2506.15442,2505.07747,2412.01506,2406.10163,2408.02555,2311.15475,2002.10880,2601.21314,2603.01515,2606.04621,2606.30673,2403.02151,2404.07191,2408.00653,2311.04400,2212.08051,2307.05663,2406.13897,2509.19995" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>37</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2606.04621v2</id>
+    <title>MeshFlow: Efficient Artistic Mesh Generation via MeshVAE and Flow-based Diffusion Transformer</title>
+    <updated>2026-06-15T11:16:56Z</updated>
+    <link href="https://arxiv.org/abs/2606.04621v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.04621v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present MeshFlow, a new method for generating artist-like 3D meshes. Current mesh generators often adopt Auto-Regressive (AR) next-token prediction, a natural choice given the discrete nature of mesh topology. However, AR methods scale poorly because the inference cost is quadratic in mesh size. They also require discretizing the vertex coordinates, which introduces quantization errors. To address these challenges, we introduce a Variational Autoencoder (VAE) that, supervised with a contrastive loss, represents both continuous vertex positions and discrete connectivity in a continuous latent space. This latent space is significantly more compact than prior token-based mesh representations. We then build a 3D generator based on a Rectified Flow transformer, generating all mesh vertices and edges in parallel. Our model generates meshes 18x faster than the fastest AR generator while also achieving excellent accuracy across standard mesh-generation metrics. Homepage: https://mesh-flow.github.io/, Code: https://github.com/facebookresearch/meshflow</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-03T08:57:15Z</published>
+    <arxiv:comment>CVPR2026 Highlight, Homepage: https://mesh-flow.github.io/, Code: https://github.com/facebookresearch/meshflow</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Weiyu Li</name>
+    </author>
+    <author>
+      <name>Antoine Toisoul</name>
+    </author>
+    <author>
+      <name>Tom Monnier</name>
+    </author>
+    <author>
+      <name>Roman Shapovalov</name>
+    </author>
+    <author>
+      <name>Rakesh Ranjan</name>
+    </author>
+    <author>
+      <name>Ping Tan</name>
+    </author>
+    <author>
+      <name>Andrea Vedaldi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.02477v3</id>
+    <title>Topology-Preserved Auto-regressive Mesh Generation in the Manner of Weaving Silk</title>
+    <updated>2026-03-02T08:42:55Z</updated>
+    <link href="https://arxiv.org/abs/2507.02477v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.02477v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing auto-regressive mesh generation approaches suffer from ineffective topology preservation, which is crucial for practical applications. This limitation stems from previous mesh tokenization methods treating meshes as simple collections of equivalent triangles, lacking awareness of the overall topological structure during generation. To address this issue, we propose a novel mesh tokenization algorithm that provides a canonical topological framework through vertex layering and ordering, ensuring critical geometric properties including manifoldness, watertightness, face normal consistency, and part awareness in the generated meshes. Measured by Compression Ratio and Bits-per-face, we also achieved state-of-the-art compression efficiency. Furthermore, we introduce an online non-manifold data processing algorithm and a training resampling strategy to expand the scale of trainable dataset and avoid costly manual data curation. Experimental results demonstrate the effectiveness of our approach, showcasing not only intricate mesh generation but also significantly improved geometric integrity.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-03T09:34:24Z</published>
+    <arxiv:comment>ICLR 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Gaochao Song</name>
+    </author>
+    <author>
+      <name>Zibo Zhao</name>
+    </author>
+    <author>
+      <name>Haohan Weng</name>
+    </author>
+    <author>
+      <name>Jingbo Zeng</name>
+    </author>
+    <author>
+      <name>Rongfei Jia</name>
+    </author>
+    <author>
+      <name>Shenghua Gao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.01506v3</id>
+    <title>Structured 3D Latents for Scalable and Versatile 3D Generation</title>
+    <updated>2025-05-30T11:13:13Z</updated>
+    <link href="https://arxiv.org/abs/2412.01506v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.01506v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a novel 3D generation method for versatile and high-quality 3D asset creation. The cornerstone is a unified Structured LATent (SLAT) representation which allows decoding to different output formats, such as Radiance Fields, 3D Gaussians, and meshes. This is achieved by integrating a sparsely-populated 3D grid with dense multiview visual features extracted from a powerful vision foundation model, comprehensively capturing both structural (geometry) and textural (appearance) information while maintaining flexibility during decoding. We employ rectified flow transformers tailored for SLAT as our 3D generation models and train models with up to 2 billion parameters on a large 3D asset dataset of 500K diverse objects. Our model generates high-quality results with text or image conditions, significantly surpassing existing methods, including recent ones at similar scales. We showcase flexible output format selection and local 3D editing capabilities which were not offered by previous models. Code, model, and data will be released.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-02T13:58:38Z</published>
+    <arxiv:comment>Project Page: https://github.com/Microsoft/TRELLIS</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jianfeng Xiang</name>
+    </author>
+    <author>
+      <name>Zelong Lv</name>
+    </author>
+    <author>
+      <name>Sicheng Xu</name>
+    </author>
+    <author>
+      <name>Yu Deng</name>
+    </author>
+    <author>
+      <name>Ruicheng Wang</name>
+    </author>
+    <author>
+      <name>Bowen Zhang</name>
+    </author>
+    <author>
+      <name>Dong Chen</name>
+    </author>
+    <author>
+      <name>Xin Tong</name>
+    </author>
+    <author>
+      <name>Jiaolong Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.07747v1</id>
+    <title>Step1X-3D: Towards High-Fidelity and Controllable Generation of Textured 3D Assets</title>
+    <updated>2025-05-12T16:56:30Z</updated>
+    <link href="https://arxiv.org/abs/2505.07747v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.07747v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While generative artificial intelligence has advanced significantly across text, image, audio, and video domains, 3D generation remains comparatively underdeveloped due to fundamental challenges such as data scarcity, algorithmic limitations, and ecosystem fragmentation. To this end, we present Step1X-3D, an open framework addressing these challenges through: (1) a rigorous data curation pipeline processing &gt;5M assets to create a 2M high-quality dataset with standardized geometric and textural properties; (2) a two-stage 3D-native architecture combining a hybrid VAE-DiT geometry generator with an diffusion-based texture synthesis module; and (3) the full open-source release of models, training code, and adaptation modules. For geometry generation, the hybrid VAE-DiT component produces TSDF representations by employing perceiver-based latent encoding with sharp edge sampling for detail preservation. The diffusion-based texture synthesis module then ensures cross-view consistency through geometric conditioning and latent-space synchronization. Benchmark results demonstrate state-of-the-art performance that exceeds existing open-source methods, while also achieving competitive quality with proprietary solutions. Notably, the framework uniquely bridges the 2D and 3D generation paradigms by supporting direct transfer of 2D control techniques~(e.g., LoRA) to 3D synthesis. By simultaneously advancing data quality, algorithmic fidelity, and reproducibility, Step1X-3D aims to establish new standards for open research in controllable 3D asset generation.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-12T16:56:30Z</published>
+    <arxiv:comment>Technical report</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Weiyu Li</name>
+    </author>
+    <author>
+      <name>Xuanyang Zhang</name>
+    </author>
+    <author>
+      <name>Zheng Sun</name>
+    </author>
+    <author>
+      <name>Di Qi</name>
+    </author>
+    <author>
+      <name>Hao Li</name>
+    </author>
+    <author>
+      <name>Wei Cheng</name>
+    </author>
+    <author>
+      <name>Weiwei Cai</name>
+    </author>
+    <author>
+      <name>Shihao Wu</name>
+    </author>
+    <author>
+      <name>Jiarui Liu</name>
+    </author>
+    <author>
+      <name>Zihao Wang</name>
+    </author>
+    <author>
+      <name>Xiao Chen</name>
+    </author>
+    <author>
+      <name>Feipeng Tian</name>
+    </author>
+    <author>
+      <name>Jianxiong Pan</name>
+    </author>
+    <author>
+      <name>Zeming Li</name>
+    </author>
+    <author>
+      <name>Gang Yu</name>
+    </author>
+    <author>
+      <name>Xiangyu Zhang</name>
+    </author>
+    <author>
+      <name>Daxin Jiang</name>
+    </author>
+    <author>
+      <name>Ping Tan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.19777v1</id>
+    <title>Q-MAGIC: Quad-only Mesh Autoregressive Generation via Singularity-Aware Circular Relative Offset Tokenization</title>
+    <updated>2026-10-14T08:28:18Z</updated>
+    <link href="https://arxiv.org/abs/2610.19777v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.19777v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autoregressive models have proven effective for triangular mesh generation by transforming it into predicting the next face, converting the non-differentiable connectivity prediction into a sequence of token predictions. However, generating quad-only meshes remains challenging because quad faces impose stricter topological constraints than triangles. The model must not only serialize quad faces into a valid token sequence, but also support unambiguous connectivity reconstruction during de-serialization. To address this, we propose Q-MAGIC, a novel autoregressive model for quad mesh generation. We first introduce a tailored serialization scheme for quad meshes, which requires at least two new vertices for the next face and is less flexible than triangles due to strict wiring constraints. To meet these requirements and reduce serialization length, we propose a singularity-aware serialization that prioritizes wiring from singular points, leading to more coherent traversals. Additionally, we propose a circular relative offset tokenization that encodes geometry mainly via local relative offsets. Built upon this representation, an autoregressive Transformer learns the underlying distribution of quad meshes via next-token prediction, enabling effective quad mesh generation. Extensive experiments demonstrate that Q-MAGIC produces more compact sequences while consistently improving geometric fidelity and mesh quality compared to state-of-the-art methods.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-14T08:28:18Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yuming Zhao</name>
+    </author>
+    <author>
+      <name>Zezeng Li</name>
+    </author>
+    <author>
+      <name>Weimin Wang</name>
+    </author>
+    <author>
+      <name>Xiang Wu</name>
+    </author>
+    <author>
+      <name>Na Lei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2404.07191v2</id>
+    <title>InstantMesh: Efficient 3D Mesh Generation from a Single Image with Sparse-view Large Reconstruction Models</title>
+    <updated>2024-04-14T16:54:24Z</updated>
+    <link href="https://arxiv.org/abs/2404.07191v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2404.07191v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present InstantMesh, a feed-forward framework for instant 3D mesh generation from a single image, featuring state-of-the-art generation quality and significant training scalability. By synergizing the strengths of an off-the-shelf multiview diffusion model and a sparse-view reconstruction model based on the LRM architecture, InstantMesh is able to create diverse 3D assets within 10 seconds. To enhance the training efficiency and exploit more geometric supervisions, e.g, depths and normals, we integrate a differentiable iso-surface extraction module into our framework and directly optimize on the mesh representation. Experimental results on public datasets demonstrate that InstantMesh significantly outperforms other latest image-to-3D baselines, both qualitatively and quantitatively. We release all the code, weights, and demo of InstantMesh, with the intention that it can make substantial contributions to the community of 3D generative AI and empower both researchers and content creators.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-04-10T17:48:37Z</published>
+    <arxiv:comment>Technical report. Project: https://github.com/TencentARC/InstantMesh</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jiale Xu</name>
+    </author>
+    <author>
+      <name>Weihao Cheng</name>
+    </author>
+    <author>
+      <name>Yiming Gao</name>
+    </author>
+    <author>
+      <name>Xintao Wang</name>
+    </author>
+    <author>
+      <name>Shenghua Gao</name>
+    </author>
+    <author>
+      <name>Ying Shan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.08051v1</id>
+    <title>Objaverse: A Universe of Annotated 3D Objects</title>
+    <updated>2022-12-15T18:56:53Z</updated>
+    <link href="https://arxiv.org/abs/2212.08051v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.08051v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Massive data corpora like WebText, Wikipedia, Conceptual Captions, WebImageText, and LAION have propelled recent dramatic progress in AI. Large neural models trained on such datasets produce impressive results and top many of today's benchmarks. A notable omission within this family of large-scale datasets is 3D data. Despite considerable interest and potential applications in 3D vision, datasets of high-fidelity 3D models continue to be mid-sized with limited diversity of object categories. Addressing this gap, we present Objaverse 1.0, a large dataset of objects with 800K+ (and growing) 3D models with descriptive captions, tags, and animations. Objaverse improves upon present day 3D repositories in terms of scale, number of categories, and in the visual diversity of instances within a category. We demonstrate the large potential of Objaverse via four diverse applications: training generative 3D models, improving tail category segmentation on the LVIS benchmark, training open-vocabulary object-navigation models for Embodied AI, and creating a new benchmark for robustness analysis of vision models. Objaverse can open new directions for research and enable new applications across the field of AI.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-15T18:56:53Z</published>
+    <arxiv:comment>Website: objaverse.allenai.org</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Matt Deitke</name>
+    </author>
+    <author>
+      <name>Dustin Schwenk</name>
+    </author>
+    <author>
+      <name>Jordi Salvador</name>
+    </author>
+    <author>
+      <name>Luca Weihs</name>
+    </author>
+    <author>
+      <name>Oscar Michel</name>
+    </author>
+    <author>
+      <name>Eli VanderBilt</name>
+    </author>
+    <author>
+      <name>Ludwig Schmidt</name>
+    </author>
+    <author>
+      <name>Kiana Ehsani</name>
+    </author>
+    <author>
+      <name>Aniruddha Kembhavi</name>
+    </author>
+    <author>
+      <name>Ali Farhadi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.00653v1</id>
+    <title>SF3D: Stable Fast 3D Mesh Reconstruction with UV-unwrapping and Illumination Disentanglement</title>
+    <updated>2024-08-01T15:41:57Z</updated>
+    <link href="https://arxiv.org/abs/2408.00653v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.00653v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present SF3D, a novel method for rapid and high-quality textured object mesh reconstruction from a single image in just 0.5 seconds. Unlike most existing approaches, SF3D is explicitly trained for mesh generation, incorporating a fast UV unwrapping technique that enables swift texture generation rather than relying on vertex colors. The method also learns to predict material parameters and normal maps to enhance the visual quality of the reconstructed 3D meshes. Furthermore, SF3D integrates a delighting step to effectively remove low-frequency illumination effects, ensuring that the reconstructed meshes can be easily used in novel illumination conditions. Experiments demonstrate the superior performance of SF3D over the existing techniques. Project page: https://stable-fast-3d.github.io</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-01T15:41:57Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Mark Boss</name>
+    </author>
+    <author>
+      <name>Zixuan Huang</name>
+    </author>
+    <author>
+      <name>Aaryaman Vasishta</name>
+    </author>
+    <author>
+      <name>Varun Jampani</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.07025v1</id>
+    <title>Scaling Mesh Generation via Compressive Tokenization</title>
+    <updated>2024-11-11T14:30:35Z</updated>
+    <link href="https://arxiv.org/abs/2411.07025v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.07025v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a compressive yet effective mesh representation, Blocked and Patchified Tokenization (BPT), facilitating the generation of meshes exceeding 8k faces. BPT compresses mesh sequences by employing block-wise indexing and patch aggregation, reducing their length by approximately 75\% compared to the original sequences. This compression milestone unlocks the potential to utilize mesh data with significantly more faces, thereby enhancing detail richness and improving generation robustness. Empowered with the BPT, we have built a foundation mesh generative model training on scaled mesh data to support flexible control for point clouds and images. Our model demonstrates the capability to generate meshes with intricate details and accurate topology, achieving SoTA performance on mesh generation and reaching the level for direct product usage.</summary>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-11T14:30:35Z</published>
+    <arxiv:comment>Homepage: https://whaohan.github.io/bpt , Code: https://github.com/whaohan/bpt</arxiv:comment>
+    <arxiv:primary_category term="cs.GR"/>
+    <author>
+      <name>Haohan Weng</name>
+    </author>
+    <author>
+      <name>Zibo Zhao</name>
+    </author>
+    <author>
+      <name>Biwen Lei</name>
+    </author>
+    <author>
+      <name>Xianghui Yang</name>
+    </author>
+    <author>
+      <name>Jian Liu</name>
+    </author>
+    <author>
+      <name>Zeqiang Lai</name>
+    </author>
+    <author>
+      <name>Zhuo Chen</name>
+    </author>
+    <author>
+      <name>Yuhong Liu</name>
+    </author>
+    <author>
+      <name>Jie Jiang</name>
+    </author>
+    <author>
+      <name>Chunchao Guo</name>
+    </author>
+    <author>
+      <name>Tong Zhang</name>
+    </author>
+    <author>
+      <name>Shenghua Gao</name>
+    </author>
+    <author>
+      <name>C. L. Philip Chen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.02555v3</id>
+    <title>MeshAnything V2: Artist-Created Mesh Generation With Adjacent Mesh Tokenization</title>
+    <updated>2024-12-01T14:34:01Z</updated>
+    <link href="https://arxiv.org/abs/2408.02555v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.02555v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Meshes are the de facto 3D representation in the industry but are labor-intensive to produce. Recently, a line of research has focused on autoregressively generating meshes. This approach processes meshes into a sequence composed of vertices and then generates them vertex by vertex, similar to how a language model generates text. These methods have achieved some success but still struggle to generate complex meshes. One primary reason for this limitation is their inefficient tokenization methods. To address this issue, we introduce MeshAnything V2, an advanced mesh generation model designed to create Artist-Created Meshes that align precisely with specified shapes. A key innovation behind MeshAnything V2 is our novel Adjacent Mesh Tokenization (AMT) method. Unlike traditional approaches that represent each face using three vertices, AMT optimizes this by employing a single vertex wherever feasible, effectively reducing the token sequence length by about half on average. This not only streamlines the tokenization process but also results in more compact and well-structured sequences, enhancing the efficiency of mesh generation. With these improvements, MeshAnything V2 effectively doubles the face limit compared to previous models, delivering superior performance without increasing computational costs. We will make our code and models publicly available. Project Page: https://buaacyw.github.io/meshanything-v2/</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-05T15:33:45Z</published>
+    <arxiv:comment>Project Page: https://buaacyw.github.io/meshanything-v2/ Github: https://github.com/buaacyw/MeshAnythingV2</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yiwen Chen</name>
+    </author>
+    <author>
+      <name>Yikai Wang</name>
+    </author>
+    <author>
+      <name>Yihao Luo</name>
+    </author>
+    <author>
+      <name>Zhengyi Wang</name>
+    </author>
+    <author>
+      <name>Zilong Chen</name>
+    </author>
+    <author>
+      <name>Jun Zhu</name>
+    </author>
+    <author>
+      <name>Chi Zhang</name>
+    </author>
+    <author>
+      <name>Guosheng Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.01515v2</id>
+    <title>FACE: A Face-based Autoregressive Representation for High-Fidelity and Efficient Mesh Generation</title>
+    <updated>2026-03-03T10:12:47Z</updated>
+    <link href="https://arxiv.org/abs/2603.01515v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.01515v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autoregressive models for 3D mesh generation suffer from a fundamental limitation: they flatten meshes into long vertex-coordinate sequences. This results in prohibitive computational costs, hindering the efficient synthesis of high-fidelity geometry. We argue this bottleneck stems from operating at the wrong semantic level. We introduce FACE, a novel Autoregressive Autoencoder (ARAE) framework that reconceptualizes the task by generating meshes at the face level. Our one-face-one-token strategy treats each triangle face, the fundamental building block of a mesh, as a single, unified token. This simple yet powerful design reduces the sequence length by a factor of nine, leading to an unprecedented compression ratio of 0.11, halving the previous state-of-the-art. This dramatic efficiency gain does not compromise quality; by pairing our face-level decoder with a powerful VecSet encoder, FACE achieves state-of-the-art reconstruction quality on standard benchmarks. The versatility of the learned latent space is further demonstrated by training a latent diffusion model that achieves high-fidelity, single-image-to-mesh generation. FACE provides a simple, scalable, and powerful paradigm that lowers the barrier to high-quality structured 3D content creation.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-02T06:47:15Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Hanxiao Wang</name>
+    </author>
+    <author>
+      <name>Yuan-Chen Guo</name>
+    </author>
+    <author>
+      <name>Ying-Tian Liu</name>
+    </author>
+    <author>
+      <name>Zi-Xin Zou</name>
+    </author>
+    <author>
+      <name>Biao Zhang</name>
+    </author>
+    <author>
+      <name>Weize Quan</name>
+    </author>
+    <author>
+      <name>Ding Liang</name>
+    </author>
+    <author>
+      <name>Yan-Pei Cao</name>
+    </author>
+    <author>
+      <name>Dong-Ming Yan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.15442v1</id>
+    <title>Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material</title>
+    <updated>2025-06-18T13:14:46Z</updated>
+    <link href="https://arxiv.org/abs/2506.15442v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.15442v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>3D AI-generated content (AIGC) is a passionate field that has significantly accelerated the creation of 3D models in gaming, film, and design. Despite the development of several groundbreaking models that have revolutionized 3D generation, the field remains largely accessible only to researchers, developers, and designers due to the complexities involved in collecting, processing, and training 3D models. To address these challenges, we introduce Hunyuan3D 2.1 as a case study in this tutorial. This tutorial offers a comprehensive, step-by-step guide on processing 3D data, training a 3D generative model, and evaluating its performance using Hunyuan3D 2.1, an advanced system for producing high-resolution, textured 3D assets. The system comprises two core components: the Hunyuan3D-DiT for shape generation and the Hunyuan3D-Paint for texture synthesis. We will explore the entire workflow, including data preparation, model architecture, training strategies, evaluation metrics, and deployment. By the conclusion of this tutorial, you will have the knowledge to finetune or develop a robust 3D generative model suitable for applications in gaming, virtual reality, and industrial design.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-18T13:14:46Z</published>
+    <arxiv:comment>Github link: https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Team Hunyuan3D</name>
+    </author>
+    <author>
+      <name>Shuhui Yang</name>
+    </author>
+    <author>
+      <name>Mingxin Yang</name>
+    </author>
+    <author>
+      <name>Yifei Feng</name>
+    </author>
+    <author>
+      <name>Xin Huang</name>
+    </author>
+    <author>
+      <name>Sheng Zhang</name>
+    </author>
+    <author>
+      <name>Zebin He</name>
+    </author>
+    <author>
+      <name>Di Luo</name>
+    </author>
+    <author>
+      <name>Haolin Liu</name>
+    </author>
+    <author>
+      <name>Yunfei Zhao</name>
+    </author>
+    <author>
+      <name>Qingxiang Lin</name>
+    </author>
+    <author>
+      <name>Zeqiang Lai</name>
+    </author>
+    <author>
+      <name>Xianghui Yang</name>
+    </author>
+    <author>
+      <name>Huiwen Shi</name>
+    </author>
+    <author>
+      <name>Zibo Zhao</name>
+    </author>
+    <author>
+      <name>Bowen Zhang</name>
+    </author>
+    <author>
+      <name>Hongyu Yan</name>
+    </author>
+    <author>
+      <name>Lifu Wang</name>
+    </author>
+    <author>
+      <name>Sicong Liu</name>
+    </author>
+    <author>
+      <name>Jihong Zhang</name>
+    </author>
+    <author>
+      <name>Meng Chen</name>
+    </author>
+    <author>
+      <name>Liang Dong</name>
+    </author>
+    <author>
+      <name>Yiwen Jia</name>
+    </author>
+    <author>
+      <name>Yulin Cai</name>
+    </author>
+    <author>
+      <name>Jiaao Yu</name>
+    </author>
+    <author>
+      <name>Yixuan Tang</name>
+    </author>
+    <author>
+      <name>Dongyuan Guo</name>
+    </author>
+    <author>
+      <name>Junlin Yu</name>
+    </author>
+    <author>
+      <name>Hao Zhang</name>
+    </author>
+    <author>
+      <name>Zheng Ye</name>
+    </author>
+    <author>
+      <name>Peng He</name>
+    </author>
+    <author>
+      <name>Runzhou Wu</name>
+    </author>
+    <author>
+      <name>Shida Wei</name>
+    </author>
+    <author>
+      <name>Chao Zhang</name>
+    </author>
+    <author>
+      <name>Yonghao Tan</name>
+    </author>
+    <author>
+      <name>Yifu Sun</name>
+    </author>
+    <author>
+      <name>Lin Niu</name>
+    </author>
+    <author>
+      <name>Shirui Huang</name>
+    </author>
+    <author>
+      <name>Bojian Zheng</name>
+    </author>
+    <author>
+      <name>Shu Liu</name>
+    </author>
+    <author>
+      <name>Shilin Chen</name>
+    </author>
+    <author>
+      <name>Xiang Yuan</name>
+    </author>
+    <author>
+      <name>Xiaofeng Yang</name>
+    </author>
+    <author>
+      <name>Kai Liu</name>
+    </author>
+    <author>
+      <name>Jianchen Zhu</name>
+    </author>
+    <author>
+      <name>Peng Chen</name>
+    </author>
+    <author>
+      <name>Tian Liu</name>
+    </author>
+    <author>
+      <name>Di Wang</name>
+    </author>
+    <author>
+      <name>Yuhong Liu</name>
+    </author>
+    <author>
+      <name> Linus</name>
+    </author>
+    <author>
+      <name>Jie Jiang</name>
+    </author>
+    <author>
+      <name>Jingwei Huang</name>
+    </author>
+    <author>
+      <name>Chunchao Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.30673v1</id>
+    <title>PolyFlow: Continuous Topology Embedding Flow Matching for Artist-style Mesh Generation</title>
+    <updated>2026-06-25T18:29:06Z</updated>
+    <link href="https://arxiv.org/abs/2606.30673v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.30673v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autoregressive Transformers dominate high-quality mesh generation by producing artist-worthy topologies, yet their inherent sequential decoding induces substantial computational overhead, falling orders of magnitude slower than parallel generative models. On the other hand, while continuous diffusion and flow-matching methods support efficient parallel synthesis across a variety of domains, they cannot be directly applied to meshes: mesh connectivity is inherently discrete and incompatible with standard continuous noise injection and denoising operations. To resolve this fundamental incompatibility, we introduce a compact topology embedder that projects discrete mesh vertex positions and normals into continuous per-vertex embeddings, where the original discrete adjacency information can be faithfully recovered via spacetime distance thresholding. After pretraining and freezing this embedder, any raw mesh can be fully converted into a continuous per-vertex state space unifying position, normal, and implicit topological attributes. Built upon this novel continuous mesh representation, we present PolyFlow, a Transformer-based flow-matching framework that achieves fully parallel vertex state denoising conditioned on extracted point-cloud features. During inference, our model completes generation rapidly via an ODE solver, and supports explicit, precise control over output mesh resolution by directly specifying the target vertex count. Extensive evaluations on the Toys4K benchmark demonstrate that PolyFlow surpasses state-of-the-art autoregressive baselines in both Chamfer Distance and Hausdorff Distance.</summary>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-25T18:29:06Z</published>
+    <arxiv:primary_category term="cs.GR"/>
+    <author>
+      <name>Chunshi Wang</name>
+    </author>
+    <author>
+      <name>Haohan Weng</name>
+    </author>
+    <author>
+      <name>Junliang Ye</name>
+    </author>
+    <author>
+      <name>Biwen Lei</name>
+    </author>
+    <author>
+      <name>Yang Li</name>
+    </author>
+    <author>
+      <name>Zibo Zhao</name>
+    </author>
+    <author>
+      <name>Zeqiang Lai</name>
+    </author>
+    <author>
+      <name>Kaiyi Zhang</name>
+    </author>
+    <author>
+      <name>Yunhan Yang</name>
+    </author>
+    <author>
+      <name>Zhuo Chen</name>
+    </author>
+    <author>
+      <name>Chunchao Guo</name>
+    </author>
+    <author>
+      <name>Yawei Luo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.10880v1</id>
+    <title>PolyGen: An Autoregressive Generative Model of 3D Meshes</title>
+    <updated>2020-02-23T17:16:34Z</updated>
+    <link href="https://arxiv.org/abs/2002.10880v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.10880v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Polygon meshes are an efficient representation of 3D geometry, and are of central importance in computer graphics, robotics and games development. Existing learning-based approaches have avoided the challenges of working with 3D meshes, instead using alternative object representations that are more compatible with neural architectures and training approaches. We present an approach which models the mesh directly, predicting mesh vertices and faces sequentially using a Transformer-based architecture. Our model can condition on a range of inputs, including object classes, voxels, and images, and because the model is probabilistic it can produce samples that capture uncertainty in ambiguous scenarios. We show that the model is capable of producing high-quality, usable meshes, and establish log-likelihood benchmarks for the mesh-modelling task. We also evaluate the conditional models on surface reconstruction metrics against alternative methods, and demonstrate competitive performance despite not training directly on this task.</summary>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-23T17:16:34Z</published>
+    <arxiv:primary_category term="cs.GR"/>
+    <author>
+      <name>Charlie Nash</name>
+    </author>
+    <author>
+      <name>Yaroslav Ganin</name>
+    </author>
+    <author>
+      <name>S. M. Ali Eslami</name>
+    </author>
+    <author>
+      <name>Peter W. Battaglia</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.06608v3</id>
+    <title>TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models</title>
+    <updated>2025-03-27T17:25:50Z</updated>
+    <link href="https://arxiv.org/abs/2502.06608v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.06608v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advancements in diffusion techniques have propelled image and video generation to unprecedented levels of quality, significantly accelerating the deployment and application of generative AI. However, 3D shape generation technology has so far lagged behind, constrained by limitations in 3D data scale, complexity of 3D data processing, and insufficient exploration of advanced techniques in the 3D domain. Current approaches to 3D shape generation face substantial challenges in terms of output quality, generalization capability, and alignment with input conditions. We present TripoSG, a new streamlined shape diffusion paradigm capable of generating high-fidelity 3D meshes with precise correspondence to input images. Specifically, we propose: 1) A large-scale rectified flow transformer for 3D shape generation, achieving state-of-the-art fidelity through training on extensive, high-quality data. 2) A hybrid supervised training strategy combining SDF, normal, and eikonal losses for 3D VAE, achieving high-quality 3D reconstruction performance. 3) A data processing pipeline to generate 2 million high-quality 3D samples, highlighting the crucial rules for data quality and quantity in training 3D generative models. Through comprehensive experiments, we have validated the effectiveness of each component in our new framework. The seamless integration of these parts has enabled TripoSG to achieve state-of-the-art performance in 3D shape generation. The resulting 3D shapes exhibit enhanced detail due to high-resolution capabilities and demonstrate exceptional fidelity to input images. Moreover, TripoSG demonstrates improved versatility in generating 3D models from diverse image styles and contents, showcasing strong generalization capabilities. To foster progress and innovation in the field of 3D generation, we will make our model publicly available.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-10T16:07:54Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yangguang Li</name>
+    </author>
+    <author>
+      <name>Zi-Xin Zou</name>
+    </author>
+    <author>
+      <name>Zexiang Liu</name>
+    </author>
+    <author>
+      <name>Dehu Wang</name>
+    </author>
+    <author>
+      <name>Yuan Liang</name>
+    </author>
+    <author>
+      <name>Zhipeng Yu</name>
+    </author>
+    <author>
+      <name>Xingchao Liu</name>
+    </author>
+    <author>
+      <name>Yuan-Chen Guo</name>
+    </author>
+    <author>
+      <name>Ding Liang</name>
+    </author>
+    <author>
+      <name>Wanli Ouyang</name>
+    </author>
+    <author>
+      <name>Yan-Pei Cao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.16761v2</id>
+    <title>Mesh-RFT: Enhancing Mesh Generation via Fine-grained Reinforcement Fine-Tuning</title>
+    <updated>2025-10-23T11:38:43Z</updated>
+    <link href="https://arxiv.org/abs/2505.16761v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.16761v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing pretrained models for 3D mesh generation often suffer from data biases and produce low-quality results, while global reinforcement learning (RL) methods rely on object-level rewards that struggle to capture local structure details. To address these challenges, we present Mesh-RFT, a novel fine-grained reinforcement fine-tuning framework that employs Masked Direct Preference Optimization (M-DPO) to enable localized refinement via quality-aware face masking. To facilitate efficient quality evaluation, we introduce an objective topology-aware scoring system to evaluate geometric integrity and topological regularity at both object and face levels through two metrics: Boundary Edge Ratio (BER) and Topology Score (TS). By integrating these metrics into a fine-grained RL strategy, Mesh-RFT becomes the first method to optimize mesh quality at the granularity of individual faces, resolving localized errors while preserving global coherence. Experiment results show that our M-DPO approach reduces Hausdorff Distance (HD) by 24.6% and improves Topology Score (TS) by 3.8% over pre-trained models, while outperforming global DPO methods with a 17.4% HD reduction and 4.9% TS gain. These results demonstrate Mesh-RFT's ability to improve geometric integrity and topological regularity, achieving new state-of-the-art performance in production-ready mesh generation. Project Page: https://hitcslj.github.io/mesh-rft/.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-22T15:04:18Z</published>
+    <arxiv:comment>NeurIPS 2025, Spotlight</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jian Liu</name>
+    </author>
+    <author>
+      <name>Jing Xu</name>
+    </author>
+    <author>
+      <name>Song Guo</name>
+    </author>
+    <author>
+      <name>Jing Li</name>
+    </author>
+    <author>
+      <name>Jingfeng Guo</name>
+    </author>
+    <author>
+      <name>Jiaao Yu</name>
+    </author>
+    <author>
+      <name>Haohan Weng</name>
+    </author>
+    <author>
+      <name>Biwen Lei</name>
+    </author>
+    <author>
+      <name>Xianghui Yang</name>
+    </author>
+    <author>
+      <name>Zhuo Chen</name>
+    </author>
+    <author>
+      <name>Fangqi Zhu</name>
+    </author>
+    <author>
+      <name>Tao Han</name>
+    </author>
+    <author>
+      <name>Chunchao Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.19188v3</id>
+    <title>FastMesh: Efficient Artistic Mesh Generation via Component Decoupling</title>
+    <updated>2026-01-15T09:17:59Z</updated>
+    <link href="https://arxiv.org/abs/2508.19188v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.19188v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent mesh generation approaches typically tokenize triangle meshes into sequences of tokens and train autoregressive models to generate these tokens sequentially. Despite substantial progress, such token sequences inevitably reuse vertices multiple times to fully represent manifold meshes, as each vertex is shared by multiple faces. This redundancy leads to excessively long token sequences and inefficient generation processes. In this paper, we propose an efficient framework that generates artistic meshes by treating vertices and faces separately, significantly reducing redundancy. We employ an autoregressive model solely for vertex generation, decreasing the token count to approximately 23% of that required by the most compact existing tokenizer. Next, we leverage a bidirectional transformer to complete the mesh in a single step by capturing inter-vertex relationships and constructing the adjacency matrix that defines the mesh faces. To further improve the generation quality, we introduce a fidelity enhancer to refine vertex positioning into more natural arrangements and propose a post-processing framework to remove undesirable edge connections. Experimental results show that our method achieves more than 8x faster speed on mesh generation compared to state-of-the-art approaches, while producing higher mesh quality.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-26T16:51:02Z</published>
+    <arxiv:comment>Accepted by 3DV 2026; Project Page: https://jhkim0759.github.io/projects/FastMesh/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jeonghwan Kim</name>
+    </author>
+    <author>
+      <name>Yushi Lan</name>
+    </author>
+    <author>
+      <name>Armando Fortes</name>
+    </author>
+    <author>
+      <name>Yongwei Chen</name>
+    </author>
+    <author>
+      <name>Xingang Pan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.07020v2</id>
+    <title>CrossGen: Learning and Generating Cross Fields for Quad Meshing</title>
+    <updated>2025-09-25T03:35:20Z</updated>
+    <link href="https://arxiv.org/abs/2506.07020v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.07020v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cross fields play a critical role in various geometry processing tasks, especially for quad mesh generation. Existing methods for cross field generation often struggle to balance computational efficiency with generation quality, using slow per-shape optimization. We introduce CrossGen, a novel framework that supports both feed-forward prediction and latent generative modeling of cross fields for quad meshing by unifying geometry and cross field representations within a joint latent space. Our method enables extremely fast computation of high-quality cross fields of general input shapes, typically within one second without per-shape optimization. Our method assumes a point-sampled surface, also called a {\em point-cloud surface}, as input, so we can accommodate various surface representations by a straightforward point sampling process. Using an auto-encoder network architecture, we encode input point-cloud surfaces into a sparse voxel grid with fine-grained latent spaces, which are decoded into both SDF-based surface geometry and cross fields(see the teaser figure). We also contribute a dataset of models with both high-quality signed distance fields (SDFs) representations and their corresponding cross fields, and use it to train our network. Once trained, the network is capable of computing a cross field of an input surface in a feed-forward manner, ensuring high geometric fidelity, noise resilience, and rapid inference. Furthermore, leveraging the same unified latent representation, we incorporate a diffusion model for computing cross fields of new shapes generated from partial input, such as sketches. To demonstrate its practical applications, we validate CrossGen on the quad mesh generation task for a large variety of surface shapes. Experimental results...</summary>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-08T07:01:00Z</published>
+    <arxiv:comment>SIGGRAPH Asia 2025 Journal Track; Project page: https://qiujiedong.github.io/publications/CrossGen/</arxiv:comment>
+    <arxiv:primary_category term="cs.GR"/>
+    <author>
+      <name>Qiujie Dong</name>
+    </author>
+    <author>
+      <name>Jiepeng Wang</name>
+    </author>
+    <author>
+      <name>Rui Xu</name>
+    </author>
+    <author>
+      <name>Cheng Lin</name>
+    </author>
+    <author>
+      <name>Yuan Liu</name>
+    </author>
+    <author>
+      <name>Shiqing Xin</name>
+    </author>
+    <author>
+      <name>Zichun Zhong</name>
+    </author>
+    <author>
+      <name>Xin Li</name>
+    </author>
+    <author>
+      <name>Changhe Tu</name>
+    </author>
+    <author>
+      <name>Taku Komura</name>
+    </author>
+    <author>
+      <name>Leif Kobbelt</name>
+    </author>
+    <author>
+      <name>Scott Schaefer</name>
+    </author>
+    <author>
+      <name>Wenping Wang</name>
+    </author>
+    <arxiv:doi>10.1145/3763299</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3763299" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.14317v5</id>
+    <title>Nautilus: Locality-aware Autoencoder for Scalable Mesh Generation</title>
+    <updated>2025-08-14T08:08:39Z</updated>
+    <link href="https://arxiv.org/abs/2501.14317v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.14317v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Triangle meshes are fundamental to 3D applications, enabling efficient modification and rasterization while maintaining compatibility with standard rendering pipelines. However, current automatic mesh generation methods typically rely on intermediate representations that lack the continuous surface quality inherent to meshes. Converting these representations into meshes produces dense, suboptimal outputs. Although recent autoregressive approaches demonstrate promise in directly modeling mesh vertices and faces, they are constrained by the limitation in face count, scalability, and structural fidelity. To address these challenges, we propose Nautilus, a locality-aware autoencoder for artist-like mesh generation that leverages the local properties of manifold meshes to achieve structural fidelity and efficient representation. Our approach introduces a novel tokenization algorithm that preserves face proximity relationships and compresses sequence length through locally shared vertices and edges, enabling the generation of meshes with an unprecedented scale of up to 5,000 faces. Furthermore, we develop a Dual-stream Point Conditioner that provides multi-scale geometric guidance, ensuring global consistency and local structural fidelity by capturing fine-grained geometric features. Extensive experiments demonstrate that Nautilus significantly outperforms state-of-the-art methods in both fidelity and scalability. The project page is at https://nautilusmeshgen.github.io.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-24T08:22:02Z</published>
+    <arxiv:comment>accepted to ICCV 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yuxuan Wang</name>
+    </author>
+    <author>
+      <name>Xuanyu Yi</name>
+    </author>
+    <author>
+      <name>Haohan Weng</name>
+    </author>
+    <author>
+      <name>Qingshan Xu</name>
+    </author>
+    <author>
+      <name>Xiaokang Wei</name>
+    </author>
+    <author>
+      <name>Xianghui Yang</name>
+    </author>
+    <author>
+      <name>Chunchao Guo</name>
+    </author>
+    <author>
+      <name>Long Chen</name>
+    </author>
+    <author>
+      <name>Hanwang Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.19545v1</id>
+    <title>Point2Quad: Generating Quad Meshes from Point Clouds via Face Prediction</title>
+    <updated>2025-04-28T07:48:17Z</updated>
+    <link href="https://arxiv.org/abs/2504.19545v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.19545v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quad meshes are essential in geometric modeling and computational mechanics. Although learning-based methods for triangle mesh demonstrate considerable advancements, quad mesh generation remains less explored due to the challenge of ensuring coplanarity, convexity, and quad-only meshes. In this paper, we present Point2Quad, the first learning-based method for quad-only mesh generation from point clouds. The key idea is learning to identify quad mesh with fused pointwise and facewise features. Specifically, Point2Quad begins with a k-NN-based candidate generation considering the coplanarity and squareness. Then, two encoders are followed to extract geometric and topological features that address the challenge of quad-related constraints, especially by combining in-depth quadrilaterals-specific characteristics. Subsequently, the extracted features are fused to train the classifier with a designed compound loss. The final results are derived after the refinement by a quad-specific post-processing. Extensive experiments on both clear and noise data demonstrate the effectiveness and superiority of Point2Quad, compared to baseline methods under comprehensive metrics.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-28T07:48:17Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Zezeng Li</name>
+    </author>
+    <author>
+      <name>Zhihui Qi</name>
+    </author>
+    <author>
+      <name>Weimin Wang</name>
+    </author>
+    <author>
+      <name>Ziliang Wang</name>
+    </author>
+    <author>
+      <name>Junyi Duan</name>
+    </author>
+    <author>
+      <name>Na Lei</name>
+    </author>
+    <arxiv:doi>10.1109/TCSVT.2025.3556130</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TCSVT.2025.3556130" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2501.12202v5</id>
+    <title>Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D Assets Generation</title>
+    <updated>2026-05-14T15:41:39Z</updated>
+    <link href="https://arxiv.org/abs/2501.12202v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2501.12202v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present Hunyuan3D 2.0, an advanced large-scale 3D synthesis system for generating high-resolution textured 3D assets. This system includes two foundation components: a large-scale shape generation model -- Hunyuan3D-DiT, and a large-scale texture synthesis model -- Hunyuan3D-Paint. The shape generative model, built on a scalable flow-based diffusion transformer, aims to create geometry that properly aligns with a given condition image, laying a solid foundation for downstream applications. The texture synthesis model, benefiting from strong geometric and diffusion priors, produces high-resolution and vibrant texture maps for either generated or hand-crafted meshes. Furthermore, we build Hunyuan3D-Studio -- a versatile, user-friendly production platform that simplifies the re-creation process of 3D assets. It allows both professional and amateur users to manipulate or even animate their meshes efficiently. We systematically evaluate our models, showing that Hunyuan3D 2.0 outperforms previous state-of-the-art models, including the open-source models and closed-source models in geometry details, condition alignment, texture quality, and etc. Hunyuan3D 2.0 is publicly released in order to fill the gaps in the open-source 3D community for large-scale foundation generative models. The code and pre-trained weights of our models are available at: https://github.com/Tencent/Hunyuan3D-2</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-01-21T15:16:54Z</published>
+    <arxiv:comment>GitHub link: https://github.com/Tencent/Hunyuan3D-2</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Zibo Zhao</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zeqiang Lai</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Qingxiang Lin</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yunfei Zhao</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Haolin Liu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Shuhui Yang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yifei Feng</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mingxin Yang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sheng Zhang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xianghui Yang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Huiwen Shi</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sicong Liu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Junta Wu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yihang Lian</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Fan Yang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ruining Tang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zebin He</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xinzhou Wang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jian Liu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xuhui Zuo</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zhuo Chen</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Biwen Lei</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Haohan Weng</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jing Xu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yiling Zhu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xinhai Liu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Lixin Xu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Changrong Hu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Shaoxiong Yang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Song Zhang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Tianyu Huang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Lifu Wang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jihong Zhang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Meng Chen</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Liang Dong</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yiwen Jia</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yulin Cai</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jiaao Yu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yixuan Tang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Hao Zhang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zheng Ye</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Peng He</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Runzhou Wu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Chao Zhang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yonghao Tan</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jie Xiao</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yangyu Tao</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jianchen Zhu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jinbao Xue</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kai Liu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Chongqing Zhao</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xinming Wu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zhichao Hu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Lei Qin</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jianbing Peng</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zhan Li</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Minghui Chen</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xipeng Zhang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Lin Niu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Paige Wang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yingkai Wang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Haozhao Kuang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zhongyi Fan</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xu Zheng</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Weihao Zhuang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>YingPing He</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Tian Liu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yong Yang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Di Wang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yuhong Liu</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jie Jiang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jingwei Huang</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Chunchao Guo</name>
+      <arxiv:affiliation>refer to the report for detailed contributions</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.16813v4</id>
+    <title>QuadLink: Autoregressive Quad-Dominant Mesh Generation via Point-Relation Learning</title>
+    <updated>2026-10-04T08:37:23Z</updated>
+    <link href="https://arxiv.org/abs/2605.16813v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.16813v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The generation of production-ready quad-dominant meshes is a cornerstone of modern 3D content creation. Generating anisotropic quad-dominant meshes from point clouds is challenging, as existing methods are typically limited to producing either pure triangular meshes or pure quadrilateral meshes with isotropic densities. In this paper, we present QuadLink, a unified framework consisting of three stages for quad-dominant mesh generation by linking points into structured faces. QuadLink formulates polygonal mesh generation as a hybrid centroid-conditioned vertex linking model: it first predicts a unified set of anchors (vertices and face centroids), then learns centroid-conditioned links that associate vertices with face centroids, and finally assembles polygonal faces with a quad-first strategy guided by robust geometric verification strategies. This link-based formulation enables efficient generation of sparse and anisotropic quad-dominant meshes with coherent edge flow and meanwhile supporting hybrid polygonal topology. To construct training data for this model, we further introduce a Tri-to-Quad Operator that converts artistic triangle meshes into quad-dominant training data via global merge selection. Extensive experiments show that QuadLink produces production-ready quad-dominant meshes from point clouds and achieves improved geometric fidelity and topological quality compared to prior baselines. Our method natively supports hybrid polygonal topology, generalizing to arbitrary n-gon meshes without architectural changes.</summary>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-16T05:04:10Z</published>
+    <arxiv:comment>Project Page: https://graphic-kiliani.github.io/QuadLink-homepage/</arxiv:comment>
+    <arxiv:primary_category term="cs.GR"/>
+    <author>
+      <name>Yiheng Zhang</name>
+    </author>
+    <author>
+      <name>Zhe Zhu</name>
+    </author>
+    <author>
+      <name>Tingrui Shen</name>
+    </author>
+    <author>
+      <name>Zhuojiang Cai</name>
+    </author>
+    <author>
+      <name>Tianxiao Li</name>
+    </author>
+    <author>
+      <name>Zixing Zhao</name>
+    </author>
+    <author>
+      <name>Qiujie Dong</name>
+    </author>
+    <author>
+      <name>Zhiyang Dou</name>
+    </author>
+    <author>
+      <name>Jiepeng Wang</name>
+    </author>
+    <author>
+      <name>Le Wan</name>
+    </author>
+    <author>
+      <name>Yuwang Wang</name>
+    </author>
+    <author>
+      <name>Wenping Wang</name>
+    </author>
+    <author>
+      <name>Yuan Liu</name>
+    </author>
+    <author>
+      <name>Cheng Lin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.15475v1</id>
+    <title>MeshGPT: Generating Triangle Meshes with Decoder-Only Transformers</title>
+    <updated>2023-11-27T01:20:11Z</updated>
+    <link href="https://arxiv.org/abs/2311.15475v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.15475v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce MeshGPT, a new approach for generating triangle meshes that reflects the compactness typical of artist-created meshes, in contrast to dense triangle meshes extracted by iso-surfacing methods from neural fields. Inspired by recent advances in powerful large language models, we adopt a sequence-based approach to autoregressively generate triangle meshes as sequences of triangles. We first learn a vocabulary of latent quantized embeddings, using graph convolutions, which inform these embeddings of the local mesh geometry and topology. These embeddings are sequenced and decoded into triangles by a decoder, ensuring that they can effectively reconstruct the mesh. A transformer is then trained on this learned vocabulary to predict the index of the next embedding given previous embeddings. Once trained, our model can be autoregressively sampled to generate new triangle meshes, directly generating compact meshes with sharp edges, more closely imitating the efficient triangulation patterns of human-crafted meshes. MeshGPT demonstrates a notable improvement over state of the art mesh generation methods, with a 9% increase in shape coverage and a 30-point enhancement in FID scores across various categories.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-27T01:20:11Z</published>
+    <arxiv:comment>Project Page: https://nihalsid.github.io/mesh-gpt/, Video: https://youtu.be/UV90O1_69_o</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yawar Siddiqui</name>
+    </author>
+    <author>
+      <name>Antonio Alliegro</name>
+    </author>
+    <author>
+      <name>Alexey Artemov</name>
+    </author>
+    <author>
+      <name>Tatiana Tommasi</name>
+    </author>
+    <author>
+      <name>Daniele Sirigatti</name>
+    </author>
+    <author>
+      <name>Vladislav Rosov</name>
+    </author>
+    <author>
+      <name>Angela Dai</name>
+    </author>
+    <author>
+      <name>Matthias Nießner</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.02151v1</id>
+    <title>TripoSR: Fast 3D Object Reconstruction from a Single Image</title>
+    <updated>2024-03-04T16:00:56Z</updated>
+    <link href="https://arxiv.org/abs/2403.02151v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.02151v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This technical report introduces TripoSR, a 3D reconstruction model leveraging transformer architecture for fast feed-forward 3D generation, producing 3D mesh from a single image in under 0.5 seconds. Building upon the LRM network architecture, TripoSR integrates substantial improvements in data processing, model design, and training techniques. Evaluations on public datasets show that TripoSR exhibits superior performance, both quantitatively and qualitatively, compared to other open-source alternatives. Released under the MIT license, TripoSR is intended to empower researchers, developers, and creatives with the latest advancements in 3D generative AI.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-04T16:00:56Z</published>
+    <arxiv:comment>Model: https://huggingface.co/stabilityai/TripoSR Code: https://github.com/VAST-AI-Research/TripoSR Demo: https://huggingface.co/spaces/stabilityai/TripoSR</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Dmitry Tochilkin</name>
+    </author>
+    <author>
+      <name>David Pankratz</name>
+    </author>
+    <author>
+      <name>Zexiang Liu</name>
+    </author>
+    <author>
+      <name>Zixuan Huang</name>
+    </author>
+    <author>
+      <name>Adam Letts</name>
+    </author>
+    <author>
+      <name>Yangguang Li</name>
+    </author>
+    <author>
+      <name>Ding Liang</name>
+    </author>
+    <author>
+      <name>Christian Laforte</name>
+    </author>
+    <author>
+      <name>Varun Jampani</name>
+    </author>
+    <author>
+      <name>Yan-Pei Cao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.05663v1</id>
+    <title>Objaverse-XL: A Universe of 10M+ 3D Objects</title>
+    <updated>2023-07-11T17:57:40Z</updated>
+    <link href="https://arxiv.org/abs/2307.05663v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.05663v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Natural language processing and 2D vision models have attained remarkable proficiency on many tasks primarily by escalating the scale of training data. However, 3D vision tasks have not seen the same progress, in part due to the challenges of acquiring high-quality 3D data. In this work, we present Objaverse-XL, a dataset of over 10 million 3D objects. Our dataset comprises deduplicated 3D objects from a diverse set of sources, including manually designed objects, photogrammetry scans of landmarks and everyday items, and professional scans of historic and antique artifacts. Representing the largest scale and diversity in the realm of 3D datasets, Objaverse-XL enables significant new possibilities for 3D vision. Our experiments demonstrate the improvements enabled with the scale provided by Objaverse-XL. We show that by training Zero123 on novel view synthesis, utilizing over 100 million multi-view rendered images, we achieve strong zero-shot generalization abilities. We hope that releasing Objaverse-XL will enable further innovations in the field of 3D vision at scale.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-11T17:57:40Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Matt Deitke</name>
+    </author>
+    <author>
+      <name>Ruoshi Liu</name>
+    </author>
+    <author>
+      <name>Matthew Wallingford</name>
+    </author>
+    <author>
+      <name>Huong Ngo</name>
+    </author>
+    <author>
+      <name>Oscar Michel</name>
+    </author>
+    <author>
+      <name>Aditya Kusupati</name>
+    </author>
+    <author>
+      <name>Alan Fan</name>
+    </author>
+    <author>
+      <name>Christian Laforte</name>
+    </author>
+    <author>
+      <name>Vikram Voleti</name>
+    </author>
+    <author>
+      <name>Samir Yitzhak Gadre</name>
+    </author>
+    <author>
+      <name>Eli VanderBilt</name>
+    </author>
+    <author>
+      <name>Aniruddha Kembhavi</name>
+    </author>
+    <author>
+      <name>Carl Vondrick</name>
+    </author>
+    <author>
+      <name>Georgia Gkioxari</name>
+    </author>
+    <author>
+      <name>Kiana Ehsani</name>
+    </author>
+    <author>
+      <name>Ludwig Schmidt</name>
+    </author>
+    <author>
+      <name>Ali Farhadi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.15265v1</id>
+    <title>DeepMesh: Auto-Regressive Artist-mesh Creation with Reinforcement Learning</title>
+    <updated>2025-03-19T14:39:30Z</updated>
+    <link href="https://arxiv.org/abs/2503.15265v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.15265v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Triangle meshes play a crucial role in 3D applications for efficient manipulation and rendering. While auto-regressive methods generate structured meshes by predicting discrete vertex tokens, they are often constrained by limited face counts and mesh incompleteness. To address these challenges, we propose DeepMesh, a framework that optimizes mesh generation through two key innovations: (1) an efficient pre-training strategy incorporating a novel tokenization algorithm, along with improvements in data curation and processing, and (2) the introduction of Reinforcement Learning (RL) into 3D mesh generation to achieve human preference alignment via Direct Preference Optimization (DPO). We design a scoring standard that combines human evaluation with 3D metrics to collect preference pairs for DPO, ensuring both visual appeal and geometric accuracy. Conditioned on point clouds and images, DeepMesh generates meshes with intricate details and precise topology, outperforming state-of-the-art methods in both precision and quality. Project page: https://zhaorw02.github.io/DeepMesh/</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-19T14:39:30Z</published>
+    <arxiv:comment>Project page: https://zhaorw02.github.io/DeepMesh/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Ruowen Zhao</name>
+    </author>
+    <author>
+      <name>Junliang Ye</name>
+    </author>
+    <author>
+      <name>Zhengyi Wang</name>
+    </author>
+    <author>
+      <name>Guangce Liu</name>
+    </author>
+    <author>
+      <name>Yiwen Chen</name>
+    </author>
+    <author>
+      <name>Yikai Wang</name>
+    </author>
+    <author>
+      <name>Jun Zhu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.13745v3</id>
+    <title>NeurCross: A Neural Approach to Computing Cross Fields for Quad Mesh Generation</title>
+    <updated>2025-05-09T16:29:27Z</updated>
+    <link href="https://arxiv.org/abs/2405.13745v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.13745v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quadrilateral mesh generation plays a crucial role in numerical simulations within Computer-Aided Design and Engineering (CAD/E). Producing high-quality quadrangulation typically requires satisfying four key criteria. First, the quadrilateral mesh should closely align with principal curvature directions. Second, singular points should be strategically placed and effectively minimized. Third, the mesh should accurately conform to sharp feature edges. Lastly, quadrangulation results should exhibit robustness against noise and minor geometric variations. Existing methods generally involve first computing a regular cross field to represent quad element orientations across the surface, followed by extracting a quadrilateral mesh aligned closely with this cross field. A primary challenge with this approach is balancing the smoothness of the cross field with its alignment to pre-computed principal curvature directions, which are sensitive to small surface perturbations and often ill-defined in spherical or planar regions.
+  To tackle this challenge, we propose NeurCross, a novel framework that simultaneously optimizes a cross field and a neural signed distance function (SDF), whose zero-level set serves as a proxy of the input shape. Our joint optimization is guided by three factors: faithful approximation of the optimized SDF surface to the input surface, alignment between the cross field and the principal curvature field derived from the SDF surface, and smoothness of the cross field. Acting as an intermediary, the neural SDF contributes in two essential ways. First, it provides an alternative, optimizable base surface exhibiting more regular principal curvature directions for guiding the cross field. Second, we leverage the Hessian matrix of the neural SDF to implicitly enforce cross field alignment with principal curvature directions...</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-22T15:32:34Z</published>
+    <arxiv:comment>SIGGRAPH 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Qiujie Dong</name>
+    </author>
+    <author>
+      <name>Huibiao Wen</name>
+    </author>
+    <author>
+      <name>Rui Xu</name>
+    </author>
+    <author>
+      <name>Shuangmin Chen</name>
+    </author>
+    <author>
+      <name>Jiaran Zhou</name>
+    </author>
+    <author>
+      <name>Shiqing Xin</name>
+    </author>
+    <author>
+      <name>Changhe Tu</name>
+    </author>
+    <author>
+      <name>Taku Komura</name>
+    </author>
+    <author>
+      <name>Wenping Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.09548v1</id>
+    <title>Meshtron: High-Fidelity, Artist-Like 3D Mesh Generation at Scale</title>
+    <updated>2024-12-12T18:38:42Z</updated>
+    <link href="https://arxiv.org/abs/2412.09548v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.09548v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Meshes are fundamental representations of 3D surfaces. However, creating high-quality meshes is a labor-intensive task that requires significant time and expertise in 3D modeling. While a delicate object often requires over $10^4$ faces to be accurately modeled, recent attempts at generating artist-like meshes are limited to $1.6$K faces and heavy discretization of vertex coordinates. Hence, scaling both the maximum face count and vertex coordinate resolution is crucial to producing high-quality meshes of realistic, complex 3D objects. We present Meshtron, a novel autoregressive mesh generation model able to generate meshes with up to 64K faces at 1024-level coordinate resolution --over an order of magnitude higher face count and $8{\times}$ higher coordinate resolution than current state-of-the-art methods. Meshtron's scalability is driven by four key components: (1) an hourglass neural architecture, (2) truncated sequence training, (3) sliding window inference, (4) a robust sampling strategy that enforces the order of mesh sequences. This results in over $50{\%}$ less training memory, $2.5{\times}$ faster throughput, and better consistency than existing works. Meshtron generates meshes of detailed, complex 3D objects at unprecedented levels of resolution and fidelity, closely resembling those created by professional artists, and opening the door to more realistic generation of detailed 3D assets for animation, gaming, and virtual environments.</summary>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-12T18:38:42Z</published>
+    <arxiv:comment>Project page: https://research.nvidia.com/labs/dir/meshtron/</arxiv:comment>
+    <arxiv:primary_category term="cs.GR"/>
+    <author>
+      <name>Zekun Hao</name>
+    </author>
+    <author>
+      <name>David W. Romero</name>
+    </author>
+    <author>
+      <name>Tsung-Yi Lin</name>
+    </author>
+    <author>
+      <name>Ming-Yu Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.14692v1</id>
+    <title>Native and Compact Structured Latents for 3D Generation</title>
+    <updated>2025-12-16T18:58:28Z</updated>
+    <link href="https://arxiv.org/abs/2512.14692v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.14692v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advancements in 3D generative modeling have significantly improved the generation realism, yet the field is still hampered by existing representations, which struggle to capture assets with complex topologies and detailed appearance. This paper present an approach for learning a structured latent representation from native 3D data to address this challenge. At its core is a new sparse voxel structure called O-Voxel, an omni-voxel representation that encodes both geometry and appearance. O-Voxel can robustly model arbitrary topology, including open, non-manifold, and fully-enclosed surfaces, while capturing comprehensive surface attributes beyond texture color, such as physically-based rendering parameters. Based on O-Voxel, we design a Sparse Compression VAE which provides a high spatial compression rate and a compact latent space. We train large-scale flow-matching models comprising 4B parameters for 3D generation using diverse public 3D asset datasets. Despite their scale, inference remains highly efficient. Meanwhile, the geometry and material quality of our generated assets far exceed those of existing models. We believe our approach offers a significant advancement in 3D generative modeling.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-16T18:58:28Z</published>
+    <arxiv:comment>Project Page: https://microsoft.github.io/TRELLIS.2/</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jianfeng Xiang</name>
+    </author>
+    <author>
+      <name>Xiaoxue Chen</name>
+    </author>
+    <author>
+      <name>Sicheng Xu</name>
+    </author>
+    <author>
+      <name>Ruicheng Wang</name>
+    </author>
+    <author>
+      <name>Zelong Lv</name>
+    </author>
+    <author>
+      <name>Yu Deng</name>
+    </author>
+    <author>
+      <name>Hongyuan Zhu</name>
+    </author>
+    <author>
+      <name>Yue Dong</name>
+    </author>
+    <author>
+      <name>Hao Zhao</name>
+    </author>
+    <author>
+      <name>Nicholas Jing Yuan</name>
+    </author>
+    <author>
+      <name>Jiaolong Yang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.19995v2</id>
+    <title>MeshMosaic: Scaling Artist Mesh Generation via Local-to-Global Assembly</title>
+    <updated>2025-11-14T05:52:48Z</updated>
+    <link href="https://arxiv.org/abs/2509.19995v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.19995v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scaling artist-designed meshes to high triangle numbers remains challenging for autoregressive generative models. Existing transformer-based methods suffer from long-sequence bottlenecks and limited quantization resolution, primarily due to the large number of tokens required and constrained quantization granularity. These issues prevent faithful reproduction of fine geometric details and structured density patterns. We introduce MeshMosaic, a novel local-to-global framework for artist mesh generation that scales to over 100K triangles--substantially surpassing prior methods, which typically handle only around 8K faces. MeshMosaic first segments shapes into patches, generating each patch autoregressively and leveraging shared boundary conditions to promote coherence, symmetry, and seamless connectivity between neighboring regions. This strategy enhances scalability to high-resolution meshes by quantizing patches individually, resulting in more symmetrical and organized mesh density and structure. Extensive experiments across multiple public datasets demonstrate that MeshMosaic significantly outperforms state-of-the-art methods in both geometric fidelity and user preference, supporting superior detail representation and practical mesh generation for real-world applications.</summary>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-24T11:02:03Z</published>
+    <arxiv:comment>Project is available at: https://xrvitd.github.io/MeshMosaic/index.html</arxiv:comment>
+    <arxiv:primary_category term="cs.GR"/>
+    <author>
+      <name>Rui Xu</name>
+    </author>
+    <author>
+      <name>Tianyang Xue</name>
+    </author>
+    <author>
+      <name>Qiujie Dong</name>
+    </author>
+    <author>
+      <name>Le Wan</name>
+    </author>
+    <author>
+      <name>Zhe Zhu</name>
+    </author>
+    <author>
+      <name>Peng Li</name>
+    </author>
+    <author>
+      <name>Zhiyang Dou</name>
+    </author>
+    <author>
+      <name>Cheng Lin</name>
+    </author>
+    <author>
+      <name>Shiqing Xin</name>
+    </author>
+    <author>
+      <name>Yuan Liu</name>
+    </author>
+    <author>
+      <name>Wenping Wang</name>
+    </author>
+    <author>
+      <name>Taku Komura</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.21420v2</id>
+    <title>QuadGPT: Native Quadrilateral Mesh Generation with Autoregressive Models</title>
+    <updated>2026-02-28T08:23:22Z</updated>
+    <link href="https://arxiv.org/abs/2509.21420v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.21420v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The generation of quadrilateral-dominant meshes is a cornerstone of professional 3D content creation. However, existing generative models generate quad meshes by first generating triangle meshes and then merging triangles into quadrilaterals with some specific rules, which typically produces quad meshes with poor topology. In this paper, we introduce QuadGPT, the first autoregressive framework for generating quadrilateral meshes in an end-to-end manner. QuadGPT formulates this as a sequence prediction paradigm, distinguished by two key innovations: a unified tokenization method to handle mixed topologies of triangles and quadrilaterals, and a specialized Reinforcement Learning fine-tuning method tDPO for better generation quality. Extensive experiments demonstrate that QuadGPT significantly surpasses previous triangle-to-quad conversion pipelines in both geometric accuracy and topological quality. Our work establishes a new benchmark for native quad-mesh generation and showcases the power of combining large-scale autoregressive models with topology-aware RL refinement for creating structured 3D assets.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-25T07:58:36Z</published>
+    <arxiv:comment>ICLR 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Jian Liu</name>
+    </author>
+    <author>
+      <name>Chunshi Wang</name>
+    </author>
+    <author>
+      <name>Song Guo</name>
+    </author>
+    <author>
+      <name>Haohan Weng</name>
+    </author>
+    <author>
+      <name>Zhen Zhou</name>
+    </author>
+    <author>
+      <name>Zhiqi Li</name>
+    </author>
+    <author>
+      <name>Jiaao Yu</name>
+    </author>
+    <author>
+      <name>Yiling Zhu</name>
+    </author>
+    <author>
+      <name>Jing Xu</name>
+    </author>
+    <author>
+      <name>Biwen Lei</name>
+    </author>
+    <author>
+      <name>Zhuo Chen</name>
+    </author>
+    <author>
+      <name>Chunchao Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.04400v2</id>
+    <title>LRM: Large Reconstruction Model for Single Image to 3D</title>
+    <updated>2024-03-09T10:47:51Z</updated>
+    <link href="https://arxiv.org/abs/2311.04400v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.04400v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose the first Large Reconstruction Model (LRM) that predicts the 3D model of an object from a single input image within just 5 seconds. In contrast to many previous methods that are trained on small-scale datasets such as ShapeNet in a category-specific fashion, LRM adopts a highly scalable transformer-based architecture with 500 million learnable parameters to directly predict a neural radiance field (NeRF) from the input image. We train our model in an end-to-end manner on massive multi-view data containing around 1 million objects, including both synthetic renderings from Objaverse and real captures from MVImgNet. This combination of a high-capacity model and large-scale training data empowers our model to be highly generalizable and produce high-quality 3D reconstructions from various testing inputs, including real-world in-the-wild captures and images created by generative models. Video demos and interactable 3D meshes can be found on our LRM project webpage: https://yiconghong.me/LRM.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-08T00:03:52Z</published>
+    <arxiv:comment>ICLR 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yicong Hong</name>
+    </author>
+    <author>
+      <name>Kai Zhang</name>
+    </author>
+    <author>
+      <name>Jiuxiang Gu</name>
+    </author>
+    <author>
+      <name>Sai Bi</name>
+    </author>
+    <author>
+      <name>Yang Zhou</name>
+    </author>
+    <author>
+      <name>Difan Liu</name>
+    </author>
+    <author>
+      <name>Feng Liu</name>
+    </author>
+    <author>
+      <name>Kalyan Sunkavalli</name>
+    </author>
+    <author>
+      <name>Trung Bui</name>
+    </author>
+    <author>
+      <name>Hao Tan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.13897v1</id>
+    <title>CLAY: A Controllable Large-scale Generative Model for Creating High-quality 3D Assets</title>
+    <updated>2024-05-30T05:57:36Z</updated>
+    <link href="https://arxiv.org/abs/2406.13897v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.13897v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the realm of digital creativity, our potential to craft intricate 3D worlds from imagination is often hampered by the limitations of existing digital tools, which demand extensive expertise and efforts. To narrow this disparity, we introduce CLAY, a 3D geometry and material generator designed to effortlessly transform human imagination into intricate 3D digital structures. CLAY supports classic text or image inputs as well as 3D-aware controls from diverse primitives (multi-view images, voxels, bounding boxes, point clouds, implicit representations, etc). At its core is a large-scale generative model composed of a multi-resolution Variational Autoencoder (VAE) and a minimalistic latent Diffusion Transformer (DiT), to extract rich 3D priors directly from a diverse range of 3D geometries. Specifically, it adopts neural fields to represent continuous and complete surfaces and uses a geometry generative module with pure transformer blocks in latent space. We present a progressive training scheme to train CLAY on an ultra large 3D model dataset obtained through a carefully designed processing pipeline, resulting in a 3D native geometry generator with 1.5 billion parameters. For appearance generation, CLAY sets out to produce physically-based rendering (PBR) textures by employing a multi-view material diffusion model that can generate 2K resolution textures with diffuse, roughness, and metallic modalities. We demonstrate using CLAY for a range of controllable 3D asset creations, from sketchy conceptual designs to production ready assets with intricate details. Even first time users can easily use CLAY to bring their vivid 3D imaginations to life, unleashing unlimited creativity.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-30T05:57:36Z</published>
+    <arxiv:comment>Project page: https://sites.google.com/view/clay-3dlm Video: https://youtu.be/YcKFp4U2Voo</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Longwen Zhang</name>
+    </author>
+    <author>
+      <name>Ziyu Wang</name>
+    </author>
+    <author>
+      <name>Qixuan Zhang</name>
+    </author>
+    <author>
+      <name>Qiwei Qiu</name>
+    </author>
+    <author>
+      <name>Anqi Pang</name>
+    </author>
+    <author>
+      <name>Haoran Jiang</name>
+    </author>
+    <author>
+      <name>Wei Yang</name>
+    </author>
+    <author>
+      <name>Lan Xu</name>
+    </author>
+    <author>
+      <name>Jingyi Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.12501v1</id>
+    <title>Artist-Created Mesh Generation from Raw Observation</title>
+    <updated>2025-09-15T23:09:27Z</updated>
+    <link href="https://arxiv.org/abs/2509.12501v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.12501v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present an end-to-end framework for generating artist-style meshes from noisy or incomplete point clouds, such as those captured by real-world sensors like LiDAR or mobile RGB-D cameras. Artist-created meshes are crucial for commercial graphics pipelines due to their compatibility with animation and texturing tools and their efficiency in rendering. However, existing approaches often assume clean, complete inputs or rely on complex multi-stage pipelines, limiting their applicability in real-world scenarios. To address this, we propose an end-to-end method that refines the input point cloud and directly produces high-quality, artist-style meshes. At the core of our approach is a novel reformulation of 3D point cloud refinement as a 2D inpainting task, enabling the use of powerful generative models. Preliminary results on the ShapeNet dataset demonstrate the promise of our framework in producing clean, complete meshes.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-15T23:09:27Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yao He</name>
+    </author>
+    <author>
+      <name>Youngjoong Kwon</name>
+    </author>
+    <author>
+      <name>Wenxiao Cai</name>
+    </author>
+    <author>
+      <name>Ehsan Adeli</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2601.21314v1</id>
+    <title>HiFi-Mesh: High-Fidelity Efficient 3D Mesh Generation via Compact Autoregressive Dependence</title>
+    <updated>2026-01-29T06:22:26Z</updated>
+    <link href="https://arxiv.org/abs/2601.21314v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2601.21314v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>High-fidelity 3D meshes can be tokenized into one-dimension (1D) sequences and directly modeled using autoregressive approaches for faces and vertices. However, existing methods suffer from insufficient resource utilization, resulting in slow inference and the ability to handle only small-scale sequences, which severely constrains the expressible structural details. We introduce the Latent Autoregressive Network (LANE), which incorporates compact autoregressive dependencies in the generation process, achieving a $6\times$ improvement in maximum generatable sequence length compared to existing methods. To further accelerate inference, we propose the Adaptive Computation Graph Reconfiguration (AdaGraph) strategy, which effectively overcomes the efficiency bottleneck of traditional serial inference through spatiotemporal decoupling in the generation process. Experimental validation demonstrates that LANE achieves superior performance across generation speed, structural detail, and geometric consistency, providing an effective solution for high-quality 3D mesh generation.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-01-29T06:22:26Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yanfeng Li</name>
+    </author>
+    <author>
+      <name>Tao Tan</name>
+    </author>
+    <author>
+      <name>Qingquan Gao</name>
+    </author>
+    <author>
+      <name>Zhiwen Cao</name>
+    </author>
+    <author>
+      <name>Xiaohong liu</name>
+    </author>
+    <author>
+      <name>Yue Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.11629v1</id>
+    <title>TreeMeshGPT: Artistic Mesh Generation with Autoregressive Tree Sequencing</title>
+    <updated>2025-03-14T17:48:06Z</updated>
+    <link href="https://arxiv.org/abs/2503.11629v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.11629v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce TreeMeshGPT, an autoregressive Transformer designed to generate high-quality artistic meshes aligned with input point clouds. Instead of the conventional next-token prediction in autoregressive Transformer, we propose a novel Autoregressive Tree Sequencing where the next input token is retrieved from a dynamically growing tree structure that is built upon the triangle adjacency of faces within the mesh. Our sequencing enables the mesh to extend locally from the last generated triangular face at each step, and therefore reduces training difficulty and improves mesh quality. Our approach represents each triangular face with two tokens, achieving a compression rate of approximately 22% compared to the naive face tokenization. This efficient tokenization enables our model to generate highly detailed artistic meshes with strong point cloud conditioning, surpassing previous methods in both capacity and fidelity. Furthermore, our method generates mesh with strong normal orientation constraints, minimizing flipped normals commonly encountered in previous methods. Our experiments show that TreeMeshGPT enhances the mesh generation quality with refined details and normal orientation consistency.</summary>
+    <category term="cs.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-14T17:48:06Z</published>
+    <arxiv:comment>CVPR 2025. Code: https://github.com/sail-sg/TreeMeshGPT</arxiv:comment>
+    <arxiv:primary_category term="cs.GR"/>
+    <author>
+      <name>Stefan Lionar</name>
+    </author>
+    <author>
+      <name>Jiabin Liang</name>
+    </author>
+    <author>
+      <name>Gim Hee Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.10163v2</id>
+    <title>MeshAnything: Artist-Created Mesh Generation with Autoregressive Transformers</title>
+    <updated>2024-10-09T05:00:16Z</updated>
+    <link href="https://arxiv.org/abs/2406.10163v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.10163v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, 3D assets created via reconstruction and generation have matched the quality of manually crafted assets, highlighting their potential for replacement. However, this potential is largely unrealized because these assets always need to be converted to meshes for 3D industry applications, and the meshes produced by current mesh extraction methods are significantly inferior to Artist-Created Meshes (AMs), i.e., meshes created by human artists. Specifically, current mesh extraction methods rely on dense faces and ignore geometric features, leading to inefficiencies, complicated post-processing, and lower representation quality. To address these issues, we introduce MeshAnything, a model that treats mesh extraction as a generation problem, producing AMs aligned with specified shapes. By converting 3D assets in any 3D representation into AMs, MeshAnything can be integrated with various 3D asset production methods, thereby enhancing their application across the 3D industry. The architecture of MeshAnything comprises a VQ-VAE and a shape-conditioned decoder-only transformer. We first learn a mesh vocabulary using the VQ-VAE, then train the shape-conditioned decoder-only transformer on this vocabulary for shape-conditioned autoregressive mesh generation. Our extensive experiments show that our method generates AMs with hundreds of times fewer faces, significantly improving storage, rendering, and simulation efficiencies, while achieving precision comparable to previous methods.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-14T16:30:25Z</published>
+    <arxiv:comment>Project Page: https://buaacyw.github.io/mesh-anything/ Code: https://github.com/buaacyw/MeshAnything</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yiwen Chen</name>
+    </author>
+    <author>
+      <name>Tong He</name>
+    </author>
+    <author>
+      <name>Di Huang</name>
+    </author>
+    <author>
+      <name>Weicai Ye</name>
+    </author>
+    <author>
+      <name>Sijin Chen</name>
+    </author>
+    <author>
+      <name>Jiaxiang Tang</name>
+    </author>
+    <author>
+      <name>Xin Chen</name>
+    </author>
+    <author>
+      <name>Zhongang Cai</name>
+    </author>
+    <author>
+      <name>Lei Yang</name>
+    </author>
+    <author>
+      <name>Gang Yu</name>
+    </author>
+    <author>
+      <name>Guosheng Lin</name>
+    </author>
+    <author>
+      <name>Chi Zhang</name>
+    </author>
+  </entry>
+</feed>
